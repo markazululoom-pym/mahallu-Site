@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Markazul Uloom Mahallu — Kanal Junction, Pariyaram</title>
+  <meta name="description" content="Official page of Markazul Uloom Mahallu (Kanal Junction, Pariyaram). Events, minutes, contact and volunteer info." />
+  <meta name="author" content="Markazul Uloom Mahallu" />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--accent:#0d6efd;--muted:#6c757d}
+    body {padding-top:72px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    .hero { background: linear-gradient(90deg, rgba(13,110,253,0.06), rgba(108,117,125,0.02)); padding:48px 0;}
+    .card-gallery img{width:100%; height:180px; object-fit:cover; border-radius:.5rem;}
+    footer{background:#f8f9fa; padding:24px 0; margin-top:40px;}
+    .nav-link{cursor:pointer;}
+    .section-title{border-left:4px solid var(--accent); padding-left:12px;}
+    .contact-card a{text-decoration:none;}
+    @media (max-width:575px){ .card-gallery img{height:140px;} .hero{padding:28px 0} }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Markazul Uloom Mahallu</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#minutes">Minutes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-6 fw-bold">Markazul Uloom Mahallu</h1>
+          <p class="lead mb-3">Kanal Junction, Pariyaram — Faith, Education & Service</p>
+          <p>Welcome to the official website of Markazul Uloom Mahallu. We coordinate madrasa activities, community welfare, monthly programs and more. All are welcome to join our events and volunteer drives.</p>
+          <p class="mt-3">
+            <a href="#events" class="btn btn-primary me-2">Upcoming Events</a>
+            <a href="#contact" class="btn btn-outline-primary">Contact Us</a>
+          </p>
+        </div>
+        <div class="col-lg-5 text-center">
+          <!-- Replace the src with your banner/logo image if available -->
+          <img src="https://via.placeholder.com/520x320.png?text=Markazul+Uloom+Mahallu" alt="Markazul Uloom Mahallu banner" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <!-- QUICK INFO -->
+    <section id="about" class="mb-5">
+      <h2 class="section-title">About</h2>
+      <div class="row mt-3">
+        <div class="col-md-7">
+          <p><strong>Markazul Uloom Mahallu</strong> is dedicated to promoting religious learning, social welfare, and community unity in Kanal Junction, Pariyaram (Kalpetta, Wayanad). Our activities include madrasa classes, monthly religious programmes, charity drives and community services.</p>
+          <p><strong>Mission:</strong> To provide quality religious education, strengthen community bonds and support needy families with transparency and care.</p>
+        </div>
+        <div class="col-md-5">
+          <div class="card shadow-sm contact-card p-3">
+            <h6 class="mb-2">Committee</h6>
+            <ul class="list-unstyled mb-0">
+              <li><strong>President:</strong> Hassan Kadiri</li>
+              <li><strong>Secretary:</strong> Ashraf Manakkodan</li>
+              <li><strong>Treasurer:</strong> Jazeel U K</li>
+            </ul>
+            <hr>
+            <p class="mb-1"><strong>Address:</strong><br>Kanal Junction, Pariyaram, Kalpetta, Wayanad — 673122</p>
+            <p class="mb-1"><strong>Contact:</strong> <a href="tel:+919446891784">+91-94468-91784</a></p>
+            <p class="mb-0"><strong>Email:</strong> <a href="mailto:markazululoompym@gmail.com">markazululoompym@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="mb-5">
+      <h2 class="section-title">Events</h2>
+      <div class="row mt-3">
+        <div class="col-md-8">
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title">Mahlarathul Badriyya</h5>
+              <p class="card-text"><strong>When:</strong> Every <strong>Last Friday</strong> of the month — Immediately after Maghrib.<br><strong>Where:</strong> Masjid Hall / Main Grounds. All community members are welcome.</p>
+              <p class="card-text">Monthly gathering for recitation and dhikr. Refreshments provided after the programme.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Committee Meetings & Madrasa</h5>
+              <p class="card-text">Monthly committee meeting — date announced via WhatsApp and this site. Madrasa classes run regularly; admissions and schedules are posted in Announcements.</p>
+              <small class="text-muted">Want your event added? Contact the Secretary.</small>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-4">
+          <!-- Calendar embed placeholder -->
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h6>Calendar</h6>
+              <p class="small text-muted">Embed your Google Calendar here for live events.</p>
+              <!-- To embed Google Calendar:
+                   1. Create a Google Calendar (e.g., "Markazul Uloom Events")
+                   2. Settings → Access permissions → Make available to public (or share link)
+                   3. Settings → Integrate calendar → Copy the iframe code and paste below replacing the placeholder.
+               Example iframe (replace src with your calendar's src):
+               <iframe src="https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_SRC" style="border:0" width="100%" height="300" frameborder="0" scrolling="no"></iframe>
+              -->
+              <div class="text-center mt-2"><small><em>Calendar not embedded</em></small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINUTES -->
+    <section id="minutes" class="mb-5">
+      <h2 class="section-title">Meeting Minutes & Documents</h2>
+      <p class="mt-3">We publish meeting minutes and reports for transparency. Upload PDFs to Google Drive and embed them here (Insert → Drive) or link them directly.</p>
+      <ul>
+        <li><a href="#" target="_blank" aria-label="Minutes 2025-11-10">Minutes — 10 Nov 2025 (PDF)</a></li>
+        <li><a href="#" target="_blank" aria-label="Annual Report 2024">Annual Report — 2024 (PDF)</a></li>
+      </ul>
+      <p class="small text-muted">Tip: Name files like <code>Minutes_YYYY-MM-DD_Markazul_Uloom.pdf</code> for clarity.</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="mb-5">
+      <h2 class="section-title">Gallery</h2>
+      <p class="mt-2">Photos from events, madrasa classes and charity drives.</p>
+      <div class="row g-3 card-gallery mt-2">
+        <div class="col-6 col-md-3"><img src="https://via.placeholder.com/400x300.png?text=Photo+1" alt="Mahlarathul Badriyya photo"></div>
+        <div class="col-6 col-md-3"><img src="https://via.placeholder.com/400x300.png?text=Photo+2" alt="Madrasa class photo"></div>
+        <div class="col-6 col-md-3"><img src="https://via.placeholder.com/400x300.png?text=Photo+3" alt="Committee meeting photo"></div>
+        <div class="col-6 col-md-3"><img src="https://via.placeholder.com/400x300.png?text=Photo+4" alt="Charity drive photo"></div>
+      </div>
+      <p class="mt-2 small text-muted">Replace placeholders with actual images (optimized to ≤200KB each for faster loading).</p>
+    </section>
+
+    <!-- CONTACT & VOLUNTEER FORM -->
+    <section id="contact" class="mb-5">
+      <h2 class="section-title">Contact & Volunteer</h2>
+      <div class="row mt-3">
+        <div class="col-md-6">
+          <h5>Contact Details</h5>
+          <p class="mb-1"><strong>Secretary:</strong> Ashraf Manakkodan</p>
+          <p class="mb-1"><strong>Phone:</strong> <a href="tel:+919446891784">+91-94468-91784</a></p>
+          <p class="mb-1"><strong>Email:</strong> <a href="mailto:markazululoompym@gmail.com">markazululoompym@gmail.com</a></p>
+          <p class="mb-1"><strong>Address:</strong><br>Kanal Junction, Pariyaram, Kalpetta, Wayanad — 673122</p>
+
+          <p class="mt-3">
+            <a class="btn btn-success me-2" href="https://wa.me/919446891784" target="_blank" rel="noopener">WhatsApp Secretary</a>
+            <a class="btn btn-outline-secondary" href="mailto:markazululoompym@gmail.com">Email Us</a>
+          </p>
+        </div>
+
+        <div class="col-md-6">
+          <h5>Volunteer / Contact Form</h5>
+          <p class="small text-muted">Embed a Google Form here to gather volunteers and queries.</p>
+          <!-- Google Form embed placeholder. Steps:
+               1. Create a Google Form titled "Markazul Uloom — Volunteer / Contact Form"
+               2. Add fields: Name, Phone, Email, Volunteer? (Yes/No), Available to help (checkboxes), Message.
+               3. Click Send → Embed (<>) → Copy iframe code and paste it below.
+               Example:
+               <iframe src="https://docs.google.com/forms/d/e/FORM_ID/viewform?embedded=true" width="100%" height="480" frameborder="0">Loading…</iframe>
+          -->
+          <div class="border rounded p-3">
+            <p class="mb-0"><em>Form not embedded — create a Google Form and paste embed code here.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">© <span id="year"></span> Markazul Uloom Mahallu — Kanal Junction, Pariyaram</p>
+      <small>Contact: <a href="mailto:markazululoompym@gmail.com">markazululoompym@gmail.com</a> • Phone: <a href="tel:+919446891784">+91-94468-91784</a></small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
